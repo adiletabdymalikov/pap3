@@ -11,3 +11,56 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.loan-container {
+  display: flex;
+  width: 650px;
+  background: #f5f5f5;
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Левая часть */
+.loan-left {
+  width: 50%;
+  padding: 25px;
+  background: white;
+}
+
+.loan-left input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.loan-left button {
+  width: 100%;
+  padding: 10px;
+  background: #0077aa;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Правая часть */
+.loan-right {
+  width: 50%;
+  background: #0aa3a3;
+  color: white;
+  padding: 25px;
+}
+
+.loan-right h4 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.loan-right p {
+  font-size: 18px;
+  margin: 10px 0;
+}
